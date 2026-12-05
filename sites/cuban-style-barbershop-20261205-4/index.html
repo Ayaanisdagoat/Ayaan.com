@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuban Style Barbershop — Austin, TX</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f7f4ef;
+      color: #1e1e1e;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: #1a222d;
+      color: #ffffff;
+      text-align: center;
+      padding: 3.5rem 1.25rem 3rem;
+      border-bottom: 5px solid #b83b3b;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e3c08d;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    header h1 {
+      font-size: clamp(1.9rem, 5vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.85rem;
+    }
+    header p {
+      max-width: 540px;
+      margin: 0 auto 1.75rem;
+      color: #d9dee5;
+      font-size: 1.05rem;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+    .btn-primary {
+      background-color: #b83b3b;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: #ffffff;
+      border: 1.5px solid #e3c08d;
+    }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+    .card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      margin-bottom: 1.5rem;
+    }
+    .card h2 {
+      font-size: 1.35rem;
+      color: #1a222d;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #f0ebe3;
+    }
+    .card p {
+      color: #3a3a3a;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .info-item {
+      background-color: #faf8f4;
+      border-left: 3px solid #b83b3b;
+      padding: 1rem 1.1rem;
+      border-radius: 6px;
+    }
+    .info-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6b6b6b;
+      margin-bottom: 0.3rem;
+      font-weight: 600;
+    }
+    .info-value {
+      font-size: 1rem;
+      color: #1a222d;
+      font-weight: 500;
+      word-break: break-word;
+    }
+    .info-value a {
+      color: #1a222d;
+      text-decoration: underline;
+      text-decoration-color: #b83b3b;
+      text-underline-offset: 3px;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1.25rem;
+      background-color: #1a222d;
+      color: #c5ccd6;
+      font-size: 0.85rem;
+    }
+    .footer-note {
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: #9aa4b2;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">Austin, Texas</span>
+    <h1>Cuban Style Barbershop</h1>
+    <p>Welcome to Cuban Style Barbershop, located on Metric Blvd in Austin, TX. Give us a call or visit us on Instagram to get in touch.</p>
+    <div class="cta-group">
+      <a class="btn btn-primary" href="tel:+17372981638">Call (737) 298-1638</a>
+      <a class="btn btn-secondary" href="https://www.instagram.com/cubanstylebarbershop/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About the Shop</h2>
+      <p>Cuban Style Barbershop is located at 11900 Metric Blvd, Ste J in Austin, Texas. For questions or to connect with the shop, reach out by phone or visit our Instagram page.</p>
+    </section>
+
+    <section class="card">
+      <h2>Location &amp; Contact</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">Address</span>
+          <div class="info-value">11900 Metric Blvd, Ste J<br>Austin, TX 78758</div>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Phone</span>
+          <div class="info-value"><a href="tel:+17372981638">(737) 298-1638</a></div>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Instagram</span>
+          <div class="info-value"><a href="https://www.instagram.com/cubanstylebarbershop/" target="_blank" rel="noopener noreferrer">@cubanstylebarbershop</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Cuban Style Barbershop &middot; 11900 Metric Blvd, Ste J, Austin, TX 78758</div>
+    <div class="footer-note">Free sample website made by Sitely, a team of high school students.</div>
+  </footer>
+</body>
+</html>
